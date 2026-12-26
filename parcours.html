@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Parcours | Rayen Ben Nasr</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site -->
+    <header id="haut">
+        <h1><a href="index.html">Rayen Ben Nasr</a></h1>
+        <p>Élève ingénieur en informatique à l'IIT Sfax</p>
+    </header>
+
+    <!-- Menu de navigation, le même sur toutes les pages -->
+    <nav>
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link active" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="experiences.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Évènements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quizz.html">Quizz</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page (container et row viennent de Bootstrap) -->
+    <div class="container contenu">
+
+        <section class="boite">
+            <h2>Mon parcours académique</h2>
+            <table class="table table-bordered table-striped caption-top">
+                <caption>Mes diplômes, du plus récent au plus ancien</caption>
+                <thead>
+                    <tr>
+                        <th>Période</th>
+                        <th>Diplôme</th>
+                        <th>Établissement</th>
+                        <th>Mention</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026 - 2029</td>
+                        <td>Diplôme d'ingénieur en informatique (1ère année)</td>
+                        <td>IIT Sfax</td>
+                        <td>En cours</td>
+                    </tr>
+                    <tr>
+                        <td>2023 - 2026</td>
+                        <td>Licence en Business Intelligence (informatique de gestion)</td>
+                        <td>ISB Sfax</td>
+                        <td>Très bien</td>
+                    </tr>
+                    <tr>
+                        <td>2023</td>
+                        <td>Baccalauréat sciences techniques</td>
+                        <td>Lycée Ali Bourguiba, Mahrès</td>
+                        <td>Assez bien</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <article class="boite">
+            <h2>Pourquoi un cycle ingénieur après la licence ?</h2>
+            <p>Après la licence, je savais faire parler des données, mais je voulais être plus solide
+                du côté logiciel : l'algorithmique, les systèmes, les réseaux. La BI reste ce que j'aime,
+                et le cycle ingénieur me donne les bases pour construire des outils plus complets.</p>
+        </article>
+
+        <section class="boite">
+            <h2>Mes diplômes en image</h2>
+            <div class="row">
+                <figure class="col-md-6">
+                    <a href="images/diplome-licence.jpg" target="_blank" title="Voir en grand"><img src="images/diplome-licence.jpg" alt="Diplôme de licence" class="photo"></a>
+                    <figcaption>Licence en Business Intelligence, juillet 2026 (informations personnelles masquées)</figcaption>
+                </figure>
+                <figure class="col-md-6">
+                    <a href="images/diplome-bac.jpg" target="_blank" title="Voir en grand"><img src="images/diplome-bac.jpg" alt="Diplôme du baccalauréat" class="photo"></a>
+                    <figcaption>Baccalauréat sciences techniques, 2023 (informations personnelles masquées)</figcaption>
+                </figure>
+            </div>
+        </section>
+    </div>
+
+    <!-- Pied de page : réseaux sociaux -->
+    <footer>
+        <p class="reseaux">
+            <a href="https://www.linkedin.com/in/rayenbennasr/" target="_blank" title="Mon profil LinkedIn"><img src="images/icones/linkedin.svg" alt="LinkedIn"></a>
+            <a href="mailto:rayen.bennasr@outlook.com" title="M'envoyer un e-mail"><img src="images/icones/email.svg" alt="E-mail"></a>
+        </p>
+        <p>Rayen Ben Nasr - Mini-projet Programmation Web 1, IIT Sfax 2026/2027</p>
+    </footer>
+
+    <!-- Bouton fixe (position: fixed) pour remonter -->
+    <a href="#haut" class="retour-haut" title="Revenir en haut de la page">Haut ↑</a>
+
+</body>
+</html>

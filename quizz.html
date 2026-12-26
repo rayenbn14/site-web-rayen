@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quizz | Rayen Ben Nasr</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site -->
+    <header id="haut">
+        <h1><a href="index.html">Rayen Ben Nasr</a></h1>
+        <p>Élève ingénieur en informatique à l'IIT Sfax</p>
+    </header>
+
+    <!-- Menu de navigation, le même sur toutes les pages -->
+    <nav>
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="experiences.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Évènements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link active" href="quizz.html">Quizz</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page (container et row viennent de Bootstrap) -->
+    <div class="container contenu">
+
+        <section class="boite">
+            <h2>Quizz : bases de données et BI</h2>
+            <p>12 questions, une seule bonne réponse à chaque fois. Cliquez sur <strong>Valider</strong>
+                pour voir votre score et la correction.</p>
+            <form id="formQuiz" name="formQuiz">
+                <fieldset class="question" id="bloc1">
+                    <legend>1. Que veut dire SQL ?</legend>
+                    <input type="radio" name="q1" id="q1a" value="a"> <label for="q1a">Simple Question Language</label><br>
+                    <input type="radio" name="q1" id="q1b" value="b"> <label for="q1b">Structured Query Language</label><br>
+                    <input type="radio" name="q1" id="q1c" value="c"> <label for="q1c">System Quality Level</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc2">
+                    <legend>2. Quelle commande SQL permet de lire des données ?</legend>
+                    <input type="radio" name="q2" id="q2a" value="a"> <label for="q2a">SELECT</label><br>
+                    <input type="radio" name="q2" id="q2b" value="b"> <label for="q2b">UPDATE</label><br>
+                    <input type="radio" name="q2" id="q2c" value="c"> <label for="q2c">INSERT</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc3">
+                    <legend>3. À quoi sert la clause WHERE ?</legend>
+                    <input type="radio" name="q3" id="q3a" value="a"> <label for="q3a">À trier les lignes</label><br>
+                    <input type="radio" name="q3" id="q3b" value="b"> <label for="q3b">À regrouper les lignes</label><br>
+                    <input type="radio" name="q3" id="q3c" value="c"> <label for="q3c">À filtrer les lignes</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc4">
+                    <legend>4. Une clé primaire...</legend>
+                    <input type="radio" name="q4" id="q4a" value="a"> <label for="q4a">peut se répéter plusieurs fois</label><br>
+                    <input type="radio" name="q4" id="q4b" value="b"> <label for="q4b">identifie chaque ligne de façon unique</label><br>
+                    <input type="radio" name="q4" id="q4c" value="c"> <label for="q4c">contient toujours du texte</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc5">
+                    <legend>5. Que veut dire ETL ?</legend>
+                    <input type="radio" name="q5" id="q5a" value="a"> <label for="q5a">Extract, Transform, Load</label><br>
+                    <input type="radio" name="q5" id="q5b" value="b"> <label for="q5b">Edit, Test, Launch</label><br>
+                    <input type="radio" name="q5" id="q5c" value="c"> <label for="q5c">Export, Table, Link</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc6">
+                    <legend>6. Dans un schéma en étoile, quelle table est au centre ?</legend>
+                    <input type="radio" name="q6" id="q6a" value="a"> <label for="q6a">Une table de dimension</label><br>
+                    <input type="radio" name="q6" id="q6b" value="b"> <label for="q6b">La table de faits</label><br>
+                    <input type="radio" name="q6" id="q6c" value="c"> <label for="q6c">Une table temporaire</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc7">
+                    <legend>7. Dans l'architecture Medallion, où sont les données brutes ?</legend>
+                    <input type="radio" name="q7" id="q7a" value="a"> <label for="q7a">Couche Gold</label><br>
+                    <input type="radio" name="q7" id="q7b" value="b"> <label for="q7b">Couche Silver</label><br>
+                    <input type="radio" name="q7" id="q7c" value="c"> <label for="q7c">Couche Bronze</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc8">
+                    <legend>8. Quelle fonction SQL compte le nombre de lignes ?</legend>
+                    <input type="radio" name="q8" id="q8a" value="a"> <label for="q8a">SUM()</label><br>
+                    <input type="radio" name="q8" id="q8b" value="b"> <label for="q8b">COUNT()</label><br>
+                    <input type="radio" name="q8" id="q8c" value="c"> <label for="q8c">MAX()</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc9">
+                    <legend>9. Dans Power BI, avec quel langage écrit-on les mesures ?</legend>
+                    <input type="radio" name="q9" id="q9a" value="a"> <label for="q9a">DAX</label><br>
+                    <input type="radio" name="q9" id="q9b" value="b"> <label for="q9b">HTML</label><br>
+                    <input type="radio" name="q9" id="q9c" value="c"> <label for="q9c">CSS</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc10">
+                    <legend>10. À quoi sert une jointure (JOIN) ?</legend>
+                    <input type="radio" name="q10" id="q10a" value="a"> <label for="q10a">À supprimer une table</label><br>
+                    <input type="radio" name="q10" id="q10b" value="b"> <label for="q10b">À créer une base de données</label><br>
+                    <input type="radio" name="q10" id="q10c" value="c"> <label for="q10c">À combiner les lignes de plusieurs tables</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc11">
+                    <legend>11. À quoi sert surtout un entrepôt de données (Data Warehouse) ?</legend>
+                    <input type="radio" name="q11" id="q11a" value="a"> <label for="q11a">À l'analyse et à la décision</label><br>
+                    <input type="radio" name="q11" id="q11b" value="b"> <label for="q11b">À envoyer des e-mails</label><br>
+                    <input type="radio" name="q11" id="q11c" value="c"> <label for="q11c">À dessiner des pages web</label><br>
+                </fieldset>
+                <fieldset class="question" id="bloc12">
+                    <legend>12. Laquelle est une base de données NoSQL ?</legend>
+                    <input type="radio" name="q12" id="q12a" value="a"> <label for="q12a">SQL Server</label><br>
+                    <input type="radio" name="q12" id="q12b" value="b"> <label for="q12b">Oracle</label><br>
+                    <input type="radio" name="q12" id="q12c" value="c"> <label for="q12c">MongoDB</label><br>
+                </fieldset>
+                <p>
+                    <input type="button" id="btnValider" value="Valider mes réponses" class="btn btn-primary">
+                    <input type="reset" id="btnEffacer" value="Recommencer" class="btn btn-outline-secondary">
+                </p>
+                <p>
+                    <label for="resultat">Votre score :</label>
+                    <input type="text" id="resultat" readonly>
+                    <input type="text" id="appreciation" readonly>
+                </p>
+            </form>
+        </section>
+
+        <section class="boite" id="correction">
+            <h2>Les bonnes réponses</h2>
+            <ol>
+                <li><strong>Structured Query Language.</strong> C'est le langage utilisé pour interroger les bases de données relationnelles.</li>
+                <li><strong>SELECT.</strong> UPDATE modifie des lignes et INSERT en ajoute.</li>
+                <li><strong>À filtrer les lignes.</strong> Pour trier on utilise ORDER BY, pour regrouper GROUP BY.</li>
+                <li><strong>Identifie chaque ligne de façon unique.</strong> Deux lignes ne peuvent pas avoir la même clé primaire.</li>
+                <li><strong>Extract, Transform, Load.</strong> On extrait les données, on les transforme, puis on les charge.</li>
+                <li><strong>La table de faits.</strong> Les dimensions (date, client...) sont autour de la table de faits.</li>
+                <li><strong>Couche Bronze.</strong> Bronze = brut, Silver = nettoyé, Gold = prêt pour les analyses.</li>
+                <li><strong>COUNT().</strong> SUM() additionne et MAX() donne la plus grande valeur.</li>
+                <li><strong>DAX.</strong> DAX veut dire Data Analysis Expressions.</li>
+                <li><strong>À combiner les lignes de plusieurs tables.</strong> On relie les tables grâce aux clés.</li>
+                <li><strong>À l'analyse et à la décision.</strong> Il rassemble les données de plusieurs sources pour les analyser.</li>
+                <li><strong>MongoDB.</strong> MongoDB stocke des documents. Les deux autres sont relationnelles.</li>
+            </ol>
+        </section>
+    </div>
+
+    <!-- Pied de page : réseaux sociaux -->
+    <footer>
+        <p class="reseaux">
+            <a href="https://www.linkedin.com/in/rayenbennasr/" target="_blank" title="Mon profil LinkedIn"><img src="images/icones/linkedin.svg" alt="LinkedIn"></a>
+            <a href="mailto:rayen.bennasr@outlook.com" title="M'envoyer un e-mail"><img src="images/icones/email.svg" alt="E-mail"></a>
+        </p>
+        <p>Rayen Ben Nasr - Mini-projet Programmation Web 1, IIT Sfax 2026/2027</p>
+    </footer>
+
+    <!-- Bouton fixe (position: fixed) pour remonter -->
+    <a href="#haut" class="retour-haut" title="Revenir en haut de la page">Haut ↑</a>
+    <script type="text/javascript" src="js/quiz.js"></script>
+</body>
+</html>

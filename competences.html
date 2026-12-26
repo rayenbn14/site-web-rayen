@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Compétences | Rayen Ben Nasr</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site -->
+    <header id="haut">
+        <h1><a href="index.html">Rayen Ben Nasr</a></h1>
+        <p>Élève ingénieur en informatique à l'IIT Sfax</p>
+    </header>
+
+    <!-- Menu de navigation, le même sur toutes les pages -->
+    <nav>
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link active" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="experiences.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Évènements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quizz.html">Quizz</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page (container et row viennent de Bootstrap) -->
+    <div class="container contenu">
+
+        <section class="boite">
+            <h2>Compétences informatiques</h2>
+            <table class="table table-bordered caption-top">
+                <caption>Ce que j'ai utilisé, et dans quel cadre</caption>
+                <thead>
+                    <tr>
+                        <th>Domaine</th>
+                        <th>Outils et technologies</th>
+                        <th>Cadre</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Langages</strong></td>
+                        <td>SQL / PL-SQL, Python, JavaScript, HTML5 et CSS3, DAX, VBA, C#, C</td>
+                        <td>PFE, stages, cours (le C est en cours à l'IIT)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Frameworks et bibliothèques</strong></td>
+                        <td>React, Tailwind CSS, Recharts, Flask, pandas, pyodbc, Bootstrap</td>
+                        <td>PFE et ce site</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Bases de données (SGBD)</strong></td>
+                        <td>SQL Server, MongoDB, Neo4j (langage Cypher)</td>
+                        <td>PFE, licence, certifications</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Business Intelligence</strong></td>
+                        <td>Power BI, Excel, ETL, entrepôt de données, schéma en étoile, SCD type 2</td>
+                        <td>PFE, stage Amilcar</td>
+                    </tr>
+                    <tr>
+                        <td><strong>IDE et outils</strong></td>
+                        <td>Visual Studio Code, Git, Power BI Desktop</td>
+                        <td>PFE et projets</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Méthodes</strong></td>
+                        <td>CRISP-DM, UML, modélisation dimensionnelle</td>
+                        <td>PFE et licence</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <div class="row">
+            <section class="col-md-8">
+                <div class="boite">
+                    <h2>Certifications</h2>
+                    <ul class="liste-carree">
+                        <li>Oracle Agentic AI Certified Foundations Associate, octobre 2026
+                            (<a href="https://lnkd.in/dGgDWkcU" target="_blank">voir le certificat</a>)</li>
+                        <li>Neo4j Fundamentals et Cypher Fundamentals, octobre 2025</li>
+                        <li>MongoDB CRUD Operations, octobre 2025</li>
+                        <li>Bootcamps Power BI et Marketing Digital, NAU Executive, 2024</li>
+                        <li>Cyber Security Course, ISIMS Google Students Club, 2023</li>
+                        <li>Web 4.0 (blockchain, IA générative, réalité virtuelle), The Area, 2023</li>
+                    </ul>
+                    <p><a href="evenements.html#certificats">Voir les certificats en image</a></p>
+                </div>
+            </section>
+
+            <aside class="col-md-4">
+                <div class="boite">
+                    <h2>Langues</h2>
+                    <ul>
+                        <li><strong>Arabe :</strong> langue maternelle</li>
+                        <li><strong>Français :</strong> B2</li>
+                        <li><strong>Anglais :</strong> B2</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Pied de page : réseaux sociaux -->
+    <footer>
+        <p class="reseaux">
+            <a href="https://www.linkedin.com/in/rayenbennasr/" target="_blank" title="Mon profil LinkedIn"><img src="images/icones/linkedin.svg" alt="LinkedIn"></a>
+            <a href="mailto:rayen.bennasr@outlook.com" title="M'envoyer un e-mail"><img src="images/icones/email.svg" alt="E-mail"></a>
+        </p>
+        <p>Rayen Ben Nasr - Mini-projet Programmation Web 1, IIT Sfax 2026/2027</p>
+    </footer>
+
+    <!-- Bouton fixe (position: fixed) pour remonter -->
+    <a href="#haut" class="retour-haut" title="Revenir en haut de la page">Haut ↑</a>
+
+</body>
+</html>

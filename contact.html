@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Rayen Ben Nasr</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site -->
+    <header id="haut">
+        <h1><a href="index.html">Rayen Ben Nasr</a></h1>
+        <p>Élève ingénieur en informatique à l'IIT Sfax</p>
+    </header>
+
+    <!-- Menu de navigation, le même sur toutes les pages -->
+    <nav>
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="experiences.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Évènements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quizz.html">Quizz</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page (container et row viennent de Bootstrap) -->
+    <div class="container contenu">
+
+        <div class="row">
+            <section class="col-md-8">
+                <div class="boite">
+                    <h2>Me contacter</h2>
+                    <form action="mailto:rayen.bennasr@outlook.com?subject=Message%20depuis%20mon%20site" method="post" enctype="text/plain">
+                        <fieldset>
+                            <legend>Envoyez-moi un message</legend>
+                            <p>
+                                <label for="nom">Votre nom :</label><br>
+                                <input type="text" id="nom" name="Nom" maxlength="50" placeholder="Prénom et nom" required>
+                            </p>
+                            <p>
+                                <label for="email">Votre e-mail :</label><br>
+                                <input type="email" id="email" name="Email" placeholder="exemple@mail.com" required>
+                            </p>
+                            <p>
+                                <label for="sujet">Sujet :</label><br>
+                                <select id="sujet" name="Sujet">
+                                    <option>Proposition de stage</option>
+                                    <option>Projet à faire ensemble</option>
+                                    <option>Question sur le site</option>
+                                    <option>Autre</option>
+                                </select>
+                            </p>
+                            <p>
+                                <label for="message">Message :</label><br>
+                                <textarea id="message" name="Message" rows="6" cols="40" required></textarea>
+                            </p>
+                            <p>
+                                <input type="submit" value="Envoyer" class="btn btn-primary">
+                                <input type="reset" value="Effacer" class="btn btn-outline-secondary">
+                            </p>
+                        </fieldset>
+                    </form>
+                    <p>Le bouton ouvre votre application e-mail avec le message déjà rempli.</p>
+                </div>
+            </section>
+
+            <aside class="col-md-4">
+                <div class="boite">
+                    <h2>En direct</h2>
+                    <p>E-mail :<br>
+                        <a href="mailto:rayen.bennasr@outlook.com">rayen.bennasr@outlook.com</a></p>
+                    <p>LinkedIn :<br>
+                        <a href="https://www.linkedin.com/in/rayenbennasr/" target="_blank">linkedin.com/in/rayenbennasr</a></p>
+                    <p>Ville : Mahrès, Sfax</p>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Pied de page : réseaux sociaux -->
+    <footer>
+        <p class="reseaux">
+            <a href="https://www.linkedin.com/in/rayenbennasr/" target="_blank" title="Mon profil LinkedIn"><img src="images/icones/linkedin.svg" alt="LinkedIn"></a>
+            <a href="mailto:rayen.bennasr@outlook.com" title="M'envoyer un e-mail"><img src="images/icones/email.svg" alt="E-mail"></a>
+        </p>
+        <p>Rayen Ben Nasr - Mini-projet Programmation Web 1, IIT Sfax 2026/2027</p>
+    </footer>
+
+    <!-- Bouton fixe (position: fixed) pour remonter -->
+    <a href="#haut" class="retour-haut" title="Revenir en haut de la page">Haut ↑</a>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Évènements | Rayen Ben Nasr</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- En-tête : titre du site -->
+    <header id="haut">
+        <h1><a href="index.html">Rayen Ben Nasr</a></h1>
+        <p>Élève ingénieur en informatique à l'IIT Sfax</p>
+    </header>
+
+    <!-- Menu de navigation, le même sur toutes les pages -->
+    <nav>
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="experiences.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link active" href="evenements.html">Évènements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Matières</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quizz.html">Quizz</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenu de la page (container et row viennent de Bootstrap) -->
+    <div class="container contenu">
+
+        <section class="boite">
+            <h2>Évènements, formations et manifestations</h2>
+            <ul class="sommaire">
+                <li><a href="#hackathon">Hackathon</a></li>
+                <li><a href="#club">Club BI My Eyes</a></li>
+                <li><a href="#formations">Formations</a></li>
+                <li><a href="#certificats">Certificats</a></li>
+            </ul>
+        </section>
+
+        <article class="boite" id="hackathon">
+            <h2>3e place au hackathon Fintech islamique</h2>
+            <p>Du 7 au 10 octobre 2025, à l'ISB. Avec mon équipe, on a développé en quelques jours une
+                application multiplateforme d'<em>Ijara</em> (un leasing conforme à la finance islamique).
+                On a terminé à la <mark>3e place</mark>, avec le prix d'Al Baraka Bank.</p>
+            <div class="row">
+                <figure class="col-md-6">
+                    <a href="images/hackathon-affiche.jpg" target="_blank" title="Voir en grand"><img src="images/hackathon-affiche.jpg" alt="Affiche de l'équipe au hackathon" class="photo"></a>
+                    <figcaption>L'affiche de notre participation</figcaption>
+                </figure>
+                <figure class="col-md-6">
+                    <a href="images/hackathon-prix.jpg" target="_blank" title="Voir en grand"><img src="images/hackathon-prix.jpg" alt="Des membres de l'équipe avec le chèque de la 3e place" class="photo"></a>
+                    <figcaption>L'annonce de la 3e place (une partie de l'équipe)</figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <article class="boite" id="club">
+            <h2>Le club BI My Eyes</h2>
+            <p>On a lancé le club en 2025 avec une journée dédiée à la Business Intelligence. Ensuite il y a
+                eu des ateliers, des séminaires, et en juillet le prix du <strong>club de l'année</strong>.</p>
+            <div class="row">
+                <figure class="col-md-4">
+                    <a href="images/journee-bi.jpg" target="_blank" title="Voir en grand"><img src="images/journee-bi.jpg" alt="Conférence pendant la journée BI" class="photo"></a>
+                    <figcaption>La journée de lancement</figcaption>
+                </figure>
+                <figure class="col-md-4">
+                    <a href="images/atelier-bi.jpg" target="_blank" title="Voir en grand"><img src="images/atelier-bi.jpg" alt="Atelier avec des étudiants sur ordinateur" class="photo"></a>
+                    <figcaption>Un atelier en salle machine</figcaption>
+                </figure>
+                <figure class="col-md-4">
+                    <a href="images/bimyeyes-equipe.jpg" target="_blank" title="Voir en grand"><img src="images/bimyeyes-equipe.jpg" alt="L'équipe du club derrière les lettres BI My Eyes" class="photo"></a>
+                    <figcaption>Une partie de l'équipe du club</figcaption>
+                </figure>
+            </div>
+            <div class="row">
+                <figure class="col-md-6">
+                    <a href="images/trophee-club-2025.jpg" target="_blank" title="Voir en grand"><img src="images/trophee-club-2025.jpg" alt="Trophée Club of the Year" class="photo"></a>
+                    <figcaption>Trophée club de l'année 2025</figcaption>
+                </figure>
+                <figure class="col-md-6">
+                    <a href="images/certificat-bimyeyes.jpg" target="_blank" title="Voir en grand"><img src="images/certificat-bimyeyes.jpg" alt="Certificat BI My Eyes" class="photo"></a>
+                    <figcaption>Le certificat remis au club</figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <article class="boite" id="formations">
+            <h2>Formations et compétitions</h2>
+            <table class="table table-bordered table-striped">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Formation ou évènement</th>
+                        <th>Organisateur</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>25 octobre 2023</td><td>Cyber Security Course</td><td>ISIMS Google Students Club</td></tr>
+                    <tr><td>21 décembre 2023</td><td>Web 4.0 : blockchain, IA générative, réalité virtuelle</td><td>The Area</td></tr>
+                    <tr><td>13 et 14 juin 2024</td><td>Business Game (Summer Camp 3.0), Hammamet</td><td>IIT / ISB</td></tr>
+                    <tr><td>24 au 27 juin 2024</td><td>Bootcamp Marketing Digital</td><td>NAU Executive</td></tr>
+                    <tr><td>3 au 6 juillet 2024</td><td>Bootcamp Power BI</td><td>NAU Executive</td></tr>
+                </tbody>
+            </table>
+            <div class="row">
+                <figure class="col-md-6">
+                    <a href="images/formation-powerbi.jpg" target="_blank" title="Voir en grand"><img src="images/formation-powerbi.jpg" alt="Poste de travail pendant la formation Power BI" class="photo"></a>
+                    <figcaption>Pendant le bootcamp Power BI</figcaption>
+                </figure>
+                <figure class="col-md-6">
+                    <a href="images/cert-powerbi.jpg" target="_blank" title="Voir en grand"><img src="images/cert-powerbi.jpg" alt="Attestation Power BI" class="photo"></a>
+                    <figcaption>Attestation du bootcamp Power BI</figcaption>
+                </figure>
+            </div>
+        </article>
+
+        <section class="boite" id="certificats">
+            <h2>Mes certificats</h2>
+            <p>Cliquez sur une image pour la voir en grand.</p>
+            <div class="row">
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-neo4j.jpg" target="_blank" title="Voir en grand"><img src="images/cert-neo4j.jpg" alt="Neo4j Fundamentals, 2025" class="photo"></a>
+                    <figcaption>Neo4j Fundamentals, 2025</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-cypher.jpg" target="_blank" title="Voir en grand"><img src="images/cert-cypher.jpg" alt="Cypher Fundamentals, 2025" class="photo"></a>
+                    <figcaption>Cypher Fundamentals, 2025</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-mongodb.jpg" target="_blank" title="Voir en grand"><img src="images/cert-mongodb.jpg" alt="MongoDB CRUD Operations, 2025" class="photo"></a>
+                    <figcaption>MongoDB CRUD Operations, 2025</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-powerbi.jpg" target="_blank" title="Voir en grand"><img src="images/cert-powerbi.jpg" alt="Bootcamp Power BI, 2024" class="photo"></a>
+                    <figcaption>Bootcamp Power BI, 2024</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-marketing.jpg" target="_blank" title="Voir en grand"><img src="images/cert-marketing.jpg" alt="Bootcamp Marketing Digital, 2024" class="photo"></a>
+                    <figcaption>Bootcamp Marketing Digital, 2024</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-businessgame.jpg" target="_blank" title="Voir en grand"><img src="images/cert-businessgame.jpg" alt="Business Game, Summer Camp 3.0, 2024" class="photo"></a>
+                    <figcaption>Business Game, Summer Camp 3.0, 2024</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-cyber.jpg" target="_blank" title="Voir en grand"><img src="images/cert-cyber.jpg" alt="Cyber Security Course, 2023" class="photo"></a>
+                    <figcaption>Cyber Security Course, 2023</figcaption>
+                </figure>
+                <figure class="col-md-3 col-6">
+                    <a href="images/cert-web4.jpg" target="_blank" title="Voir en grand"><img src="images/cert-web4.jpg" alt="Formation Web 4.0, 2023" class="photo"></a>
+                    <figcaption>Formation Web 4.0, 2023</figcaption>
+                </figure>
+            </div>
+        </section>
+    </div>
+
+    <!-- Pied de page : réseaux sociaux -->
+    <footer>
+        <p class="reseaux">
+            <a href="https://www.linkedin.com/in/rayenbennasr/" target="_blank" title="Mon profil LinkedIn"><img src="images/icones/linkedin.svg" alt="LinkedIn"></a>
+            <a href="mailto:rayen.bennasr@outlook.com" title="M'envoyer un e-mail"><img src="images/icones/email.svg" alt="E-mail"></a>
+        </p>
+        <p>Rayen Ben Nasr - Mini-projet Programmation Web 1, IIT Sfax 2026/2027</p>
+    </footer>
+
+    <!-- Bouton fixe (position: fixed) pour remonter -->
+    <a href="#haut" class="retour-haut" title="Revenir en haut de la page">Haut ↑</a>
+
+</body>
+</html>
